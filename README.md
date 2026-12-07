@@ -121,11 +121,12 @@ Spectral rulesets for the provider's contracts.
 - [Blender — jsonschema rules](https://apis.io/rules/blender/blender-jsonschema-spectral-rules/)
 - [Blender API Rules](https://apis.io/rules/blender/blender-spectral-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Blender Domain Security](https://apis.io/security/blender/blender-domain-security/)
+- [Blender Vulnerability Disclosure](https://apis.io/security/blender/blender-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -154,11 +155,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.blender.org/api/current/info_quickstart.html)
 - [Support](https://www.blender.org/support/)
 - [Blog](https://www.blender.org/news/)
+- [Security](https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/)
 - [GitHub](https://github.com/blender)
 
 ## API Evangelist rating
 
-**Kin Score 27.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.8** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -192,6 +194,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
